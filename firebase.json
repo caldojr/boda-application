@@ -1,0 +1,31 @@
+{
+  "functions": {
+    "source": "functions"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "boda-a525d",
+          "appId": "1:402808975743:android:25e4ac1f496b5c7e496a4a",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "boda-a525d",
+          "configurations": {
+            "android": "1:402808975743:android:25e4ac1f496b5c7e496a4a",
+            "ios": "1:402808975743:ios:15897eaba86d2b45496a4a",
+            "macos": "1:402808975743:ios:15897eaba86d2b45496a4a",
+            "web": "1:402808975743:web:114f8d8ba941f9ea496a4a",
+            "windows": "1:402808975743:web:c0e760ab06b430db496a4a"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "indexes": "firestore.indexes.json"
+  }
+}
